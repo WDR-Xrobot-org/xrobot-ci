@@ -30,6 +30,9 @@ modules:
 - id: WDR-Xrobot-org/HostData
   repo: https://github.com/WDR-Xrobot-org/HostData.git
   status: community
+- id: WDR-Xrobot-org/wdr_protocol
+  repo: https://github.com/WDR-Xrobot-org/wdr_protocol.git
+  status: community
 - id: WDR-Xrobot-org/I6x
   repo: https://github.com/WDR-Xrobot-org/I6x.git
   status: community
