@@ -79,3 +79,6 @@ modules:
 - id: WDR-Xrobot-org/VQFAHRS
   repo: https://github.com/WDR-Xrobot-org/VQFAHRS.git
   status: community
+- id: WDR-Xrobot-org/HostReferee
+  repo: https://github.com/WDR-Xrobot-org/HostReferee.git
+  status: community
