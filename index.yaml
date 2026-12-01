@@ -82,3 +82,6 @@ modules:
 - id: WDR-Xrobot-org/HostReferee
   repo: https://github.com/WDR-Xrobot-org/HostReferee.git
   status: community
+- id: WDR-Xrobot-org/LSM6DSV
+  repo: https://github.com/WDR-Xrobot-org/LSM6DSV.git
+  status: community
