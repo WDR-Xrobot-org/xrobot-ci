@@ -85,3 +85,6 @@ modules:
 - id: WDR-Xrobot-org/LSM6DSV
   repo: https://github.com/WDR-Xrobot-org/LSM6DSV.git
   status: community
+- id: WDR-Xrobot-org/IdentifySampler
+  repo: https://github.com/WDR-Xrobot-org/IdentifySampler.git
+  status: community
