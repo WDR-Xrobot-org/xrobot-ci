@@ -24,8 +24,8 @@ modules:
 - id: WDR-Xrobot-org/EventBinder
   repo: https://github.com/WDR-Xrobot-org/EventBinder.git
   status: community
-- id: WDR-Xrobot-org/Gimbal
-  repo: https://github.com/WDR-Xrobot-org/Gimbal.git
+- id: WDR-Xrobot-org/Sentry26Gimbal
+  repo: https://github.com/WDR-Xrobot-org/Sentry26Gimbal.git
   status: community
 - id: WDR-Xrobot-org/HostData
   repo: https://github.com/WDR-Xrobot-org/HostData.git
