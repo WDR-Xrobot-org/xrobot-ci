@@ -91,3 +91,6 @@ modules:
 - id: WDR-Xrobot-org/SuperCap
   repo: https://github.com/WDR-Xrobot-org/SuperCap.git
   status: community
+- id: WDR-Xrobot-org/RobotTopics
+  repo: https://github.com/WDR-Xrobot-org/RobotTopics.git
+  status: community
