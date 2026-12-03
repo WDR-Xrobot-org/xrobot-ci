@@ -88,3 +88,6 @@ modules:
 - id: WDR-Xrobot-org/IdentifySampler
   repo: https://github.com/WDR-Xrobot-org/IdentifySampler.git
   status: community
+- id: WDR-Xrobot-org/SuperCap
+  repo: https://github.com/WDR-Xrobot-org/SuperCap.git
+  status: community
