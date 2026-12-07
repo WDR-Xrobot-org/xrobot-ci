@@ -94,3 +94,9 @@ modules:
 - id: WDR-Xrobot-org/RobotTopics
   repo: https://github.com/WDR-Xrobot-org/RobotTopics.git
   status: community
+- id: WDR-Xrobot-org/Sentry27Gimbal
+  repo: https://github.com/WDR-Xrobot-org/Sentry27Gimbal.git
+  status: community
+- id: WDR-Xrobot-org/three_fric_launcher
+  repo: https://github.com/WDR-Xrobot-org/three_fric_launcher.git
+  status: community
