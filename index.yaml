@@ -97,3 +97,9 @@ modules:
 - id: WDR-Xrobot-org/Sentry27Gimbal
   repo: https://github.com/WDR-Xrobot-org/Sentry27Gimbal.git
   status: community
+- id: WDR-Xrobot-org/BoardTimeSync
+  repo: https://github.com/WDR-Xrobot-org/BoardTimeSync.git
+  status: community
+- id: WDR-Xrobot-org/CANSharedTopic
+  repo: https://github.com/WDR-Xrobot-org/CANSharedTopic.git
+  status: community
